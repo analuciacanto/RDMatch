@@ -1,4 +1,4 @@
-# Apresenatação
+# Apresentação
 
 Com o RDMatch, você define suas preferências e as funcionalidades que procura, e nosso recomendador utiliza essas informações para indicar os produtos mais adequados ao seu perfil. Uma forma prática, inteligente e personalizada de encontrar exatamente o que você precisa.
 
