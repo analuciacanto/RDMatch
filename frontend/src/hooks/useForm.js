@@ -8,7 +8,8 @@ const useForm = (initialState) => {
     setFormData({ ...formData, [field]: value });
   };
 
-  return { formData, handleChange };
+  const handleReset = () => setFormData(initialState);
+  return { formData, handleChange, handleReset };
 };
 
 export default useForm;

@@ -6,6 +6,8 @@ const useProducts = () => {
   const [features, setFeatures] = useState([]);
   const [products, setProducts] = useState([]);
 
+  //Pega os produtos da API e extrai preferências e features aleatoriamente
+
   useEffect(() => {
     const fetchData = async () => {
       try {
