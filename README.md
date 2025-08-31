@@ -2,6 +2,8 @@
 
 Com o RDMatch, você define suas preferências e as funcionalidades que procura, e nosso recomendador utiliza essas informações para indicar os produtos mais adequados ao seu perfil. Uma forma prática, inteligente e personalizada de encontrar exatamente o que você precisa.
 
+![GIF demonstrativo](assets/images/exemplo.gif)
+
 ## Funcionalidades  
 
 - Formulário interativo dividido em etapas (wizard)  
@@ -21,10 +23,6 @@ Durante o desafio, eu:
 - Modelei a interface com Tailwind CSS, garantindo responsividade
 - Implementei um stepper para acompanhar o progresso do usuário
 - Implementei mais cenários de testes 
-
-## Demonstração
-
-
 
 ## Tecnologias Utilizadas
 
