@@ -2,6 +2,30 @@
 
 Com o RDMatch, você define suas preferências e as funcionalidades que procura, e nosso recomendador utiliza essas informações para indicar os produtos mais adequados ao seu perfil. Uma forma prática, inteligente e personalizada de encontrar exatamente o que você precisa.
 
+## Funcionalidades  
+
+- Formulário interativo dividido em etapas (wizard)  
+- Seleção de **preferências** e **funcionalidades**  
+- Algoritmo de recomendação que analisa e ranqueia produtos  
+- Exibição dos **3 melhores produtos recomendados**  
+- Layout responsivo com **React + Tailwind CSS**  
+- Componentização para facilitar manutenção e reuso  
+
+## O que eu desenvolvi
+
+Durante o desafio, eu:
+
+- Desenvolvi um algoritmo de recomendação que seleciona 1 ou até 3 melhores produtos com base em preferências e funcionalidades
+- Criei um formulário multi-etapas para guiar o usuário no processo
+- Estruturei a aplicação em componentes reutilizáveis e organizados
+- Modelei a interface com Tailwind CSS, garantindo responsividade
+- Implementei um stepper para acompanhar o progresso do usuário
+- Implementei mais cenários de testes 
+
+## Demonstração
+
+
+
 ## Tecnologias Utilizadas
 
 Este projeto utiliza as seguintes tecnologias principais:
